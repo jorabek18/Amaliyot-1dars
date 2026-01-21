@@ -1,0 +1,197 @@
+
+
+ .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    background-color: #f5f5f5;
+}
+
+.card {
+    background: #fff;
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-img {
+    background-color: #F5F5F5;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    position: relative;
+}
+
+.card-img img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.card button {
+    width: 100%;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.card button:hover {
+    background-color: #333;
+}
+
+.bolacha {
+    padding: 15px;
+}
+
+.bolacha h2 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 10px 0;
+    color: #000;
+}
+
+.yonma-yon {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.yonma-yon p:first-child {
+    color: #DB4444;
+    font-weight: 600;
+    font-size: 16px;
+    margin: 0;
+}
+
+.yonma-yon p:last-child {
+    color: #7D8184;
+    text-decoration: line-through;
+    font-size: 16px;
+    margin: 0;
+}
+
+.discount-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: #DB4444;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    z-index: 1;
+}
+
+.old-price {
+    color: #7D8184;
+    text-decoration: line-through;
+    font-size: 16px;
+    margin: 0;
+}
+
+.card {
+    background: #fff;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.card-img {
+    background-color: #F5F5F5;
+    height: 250px;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 20px;
+}
+
+.skitka {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #DB4444;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.card-img img {
+    max-width: 80%;
+    max-height: 70%;
+    object-fit: contain;
+}
+
+.add-btn {
+    width: 100%;
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    margin-top: auto;
+}
+
+.bolacha {
+    padding: 15px 0;
+}
+
+.bolacha h2 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.yonma-yon {
+    display: flex;
+    gap: 15px;
+}
+
+.p1 {
+    color: #DB4444;
+    font-weight: bold;
+}
+
+.p2 {
+    color: #7D8184;
+    text-decoration: line-through;
+}
+
+.card:hover{
+    transform: scale(1.02);
+    transition: 0.7s all;
+}
+
+button{
+    transition: 0.3s all;
+}
+
+.card-img button:hover{
+    transform: scale(1.03);
+    transition: 0.5s all;
+    background-color:red;
+
+    color: white
+}
+
+
+.card-img img:hover{
+    
+}

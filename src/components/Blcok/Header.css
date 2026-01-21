@@ -1,0 +1,117 @@
+
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    color: inherit;
+    list-style: none;
+    
+}
+
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+
+
+.header {
+    border-bottom: 0.5px solid #0000004d;
+    padding: 20px 0;
+    background-color: #fff;
+}
+
+.header .container {
+    max-width: 1570px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.logo h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.nav ul {
+    display: flex;
+    gap: 48px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav ul li a {
+    text-decoration: none;
+    color: #000;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.search-box {
+    background-color: #F5F5F5;
+    padding: 7px 12px 7px 20px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 12px;
+    width: 150px;
+}
+
+.search-icon {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.icon-item {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.icon-badge {
+    position: relative;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.icon-badge span {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #DB4444;
+    color: white;
+    font-size: 10px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
